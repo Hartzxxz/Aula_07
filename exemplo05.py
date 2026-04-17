@@ -17,4 +17,6 @@ for l in range(10):
 # Exibindo os livros cadastrados a partir de 2020
 for l in livros:
     if l['Ano'] >= 2020:
-        print(l)
+        #print(l)
+        print(f'Nome do livro: {l{'nome'}'}')
+        print(f'Ano: {l{'nome'}'}')
